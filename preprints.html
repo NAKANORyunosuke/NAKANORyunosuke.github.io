@@ -57,3 +57,41 @@ og_description: "プレプリントの一覧と PDF を掲載"
         </div>
     </div>
 </section>
+
+{% assign with_ai = preprints.with_ai %}
+<section class="section-card glass-panel">
+    <div class="section-heading">
+        <h2 class="lang-ja">{{ with_ai.title.ja }}</h2>
+        <h2 class="lang-en">{{ with_ai.title.en }}</h2>
+        <p class="section-description lang-ja">{{ with_ai.note.ja }}</p>
+        <p class="section-description lang-en">{{ with_ai.note.en }}</p>
+    </div>
+    <div class="lang-ja">
+        <div class="highlight-card">
+            <ul class="timeline">
+                {% for item in with_ai.items %}
+                <li class="timeline-item"><span class="timeline-date">{{ item.date.ja }}</span>
+                    <div class="timeline-desc">{{ item.description.ja }}{% if item.pdf %}<br><a
+                            href="{{ item.pdf | relative_url }}">PDF をダウンロード</a>{% endif %}</div>
+                </li>
+                {% else %}
+                <li class="timeline-item">{{ with_ai.empty_message.ja }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+    <div class="lang-en">
+        <div class="highlight-card">
+            <ul class="timeline">
+                {% for item in with_ai.items %}
+                <li class="timeline-item"><span class="timeline-date">{{ item.date.en }}</span>
+                    <div class="timeline-desc">{{ item.description.en }}{% if item.pdf %}<br><a
+                            href="{{ item.pdf | relative_url }}">Download PDF</a>{% endif %}</div>
+                </li>
+                {% else %}
+                <li class="timeline-item">{{ with_ai.empty_message.en }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</section>

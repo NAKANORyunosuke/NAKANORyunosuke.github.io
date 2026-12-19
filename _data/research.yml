@@ -87,6 +87,47 @@ sections:
       empty_message:
           ja: "Coming soon..."
           en: "Coming soon..."
+      # 数学の部分に AI を多く使った論文. preprints.html にだけ出す (トップと研究活動のページには出さない).
+      # 項目の書き方と pdf: の扱いは上の items と同じ.
+      with_ai:
+          title:
+              ja: "AI との共同研究"
+              en: "Joint Work with AI"
+          note:
+              ja: "数学の部分に AI を多く使った論文です. "
+              en: "Papers in which AI was used extensively for the mathematics."
+          items:
+              - date:
+                    ja: "2026年12月18日"
+                    en: "18 December 2026"
+                pdf: "/assets/pdf/preprints/koszul-column-partitions.pdf"
+                description:
+                    ja: 'NAKANO Ryunosuke, "Partitions of the columns in the Koszul complexes for logarithmic series solutions of homogeneous $A$-hypergeometric systems", preprint（<a href="https://github.com/NAKANORyunosuke/GKZSeries-papers/tree/v1/koszul-column-partitions">GKZSeries-papers v1</a>）, 2026年12月18日'
+                    en: 'NAKANO Ryunosuke, "Partitions of the columns in the Koszul complexes for logarithmic series solutions of homogeneous $A$-hypergeometric systems", preprint (<a href="https://github.com/NAKANORyunosuke/GKZSeries-papers/tree/v1/koszul-column-partitions">GKZSeries-papers v1</a>), 18 December 2026'
+              - date:
+                    ja: "2026年12月17日"
+                    en: "17 December 2026"
+                pdf: "/assets/pdf/preprints/lichtenbaum-number-fields.pdf"
+                description:
+                    ja: 'MATSUKAWA Hisato, NAKANO Ryunosuke, "The Lichtenbaum conjecture for number fields", preprint（<a href="https://hexagonmath.org/2612.03275v1">hexagon:2612.03275v1</a>）, 2026年12月17日'
+                    en: 'MATSUKAWA Hisato, NAKANO Ryunosuke, "The Lichtenbaum conjecture for number fields", preprint (<a href="https://hexagonmath.org/2612.03275v1">hexagon:2612.03275v1</a>), 17 December 2026'
+              - date:
+                    ja: "2026年12月17日"
+                    en: "17 December 2026"
+                pdf: "/assets/pdf/preprints/koszul-column-variation.pdf"
+                description:
+                    ja: 'NAKANO Ryunosuke, "Variation of the columns in the Koszul complexes for logarithmic series solutions of homogeneous $A$-hypergeometric systems", preprint（<a href="https://github.com/NAKANORyunosuke/GKZSeries-papers/tree/v1/koszul-column-variation">GKZSeries-papers v1</a>）, 2026年12月17日'
+                    en: 'NAKANO Ryunosuke, "Variation of the columns in the Koszul complexes for logarithmic series solutions of homogeneous $A$-hypergeometric systems", preprint (<a href="https://github.com/NAKANORyunosuke/GKZSeries-papers/tree/v1/koszul-column-variation">GKZSeries-papers v1</a>), 17 December 2026'
+              - date:
+                    ja: "2026年12月16日"
+                    en: "16 December 2026"
+                pdf: "/assets/pdf/preprints/logarithmic-series-rank-jumps.pdf"
+                description:
+                    ja: 'NAKANO Ryunosuke, "Logarithmic series solutions and rank jumps of homogeneous $A$-hypergeometric systems", preprint（<a href="https://github.com/NAKANORyunosuke/GKZSeries-papers/tree/v1/logarithmic-series-rank-jumps">GKZSeries-papers v1</a>）, 2026年12月16日'
+                    en: 'NAKANO Ryunosuke, "Logarithmic series solutions and rank jumps of homogeneous $A$-hypergeometric systems", preprint (<a href="https://github.com/NAKANORyunosuke/GKZSeries-papers/tree/v1/logarithmic-series-rank-jumps">GKZSeries-papers v1</a>), 16 December 2026'
+          empty_message:
+              ja: "Coming soon..."
+              en: "Coming soon..."
     - id: talks
       title:
           ja: "口頭発表"

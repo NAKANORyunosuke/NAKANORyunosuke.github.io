@@ -22,3 +22,4 @@ Modernized GitHub Pages setup for the Jekyll + TypeScript site.
 ## Preprints
 - Put the PDF in `assets/pdf/preprints/` and add `pdf: "/assets/pdf/preprints/<file>.pdf"` to the entry in the `preprints` section of `_data/research.yml`. The PDF link then appears on `research-activity.html` and `preprints.html`.
 - Once the paper is on arXiv, add the arXiv link to the entry's `description` and keep the `pdf:` line; both links are shown. Replace the PDF when a new version is posted.
+- Papers that used AI extensively for the mathematics go under `preprints.with_ai.items` instead, in the same format. They are listed only on `preprints.html`, under "AI との共同研究 / Joint Work with AI".
