@@ -1,0 +1,107 @@
+<div id="gkz-weights" markdown="0">
+  <style>
+    .post__content:has(> #gkz-weights) { min-width: 0; }
+    #gkz-weights fieldset {
+      min-width: 0;
+      margin: 0;
+      padding: 1rem;
+      border: 1px solid var(--color-border);
+      background: var(--color-surface-1);
+    }
+    #gkz-weights legend {
+      padding: 0 .5rem;
+      font-weight: 600;
+    }
+    #gkz-weights input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+    }
+    #gkz-weights label {
+      display: inline-block;
+      padding: .6rem .75rem;
+      border: 1px solid var(--color-border);
+      font: 600 .95rem/1.5 var(--font-mono);
+      cursor: pointer;
+    }
+    #gkz-weights label:hover { border-color: var(--color-accent); }
+    #gkz-weights input:checked + label {
+      background: var(--color-accent);
+      color: var(--color-surface-1);
+      border-color: var(--color-accent);
+    }
+    #gkz-weights input:focus-visible + label {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 3px;
+    }
+    #gkz-weights .plot {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 49rem;
+      align-items: center;
+      justify-content: space-evenly;
+      gap: .5rem 1.5rem;
+      padding-top: 1rem;
+    }
+    #gkz-weights svg {
+      flex: 1 1 17rem;
+      max-width: 24rem;
+      min-width: 0;
+      font: 14px var(--font-mono);
+      fill: var(--color-text);
+    }
+    #gkz-weights .result { flex: 1 1 14rem; }
+    #gkz-weights .result > div > span { display: block; }
+    #gkz-weights .result b {
+      display: block;
+      font: normal 1.45rem/1.7 var(--font-heading);
+    }
+    #gkz-weights .result .katex { color: var(--color-accent); }
+    #gkz-g:checked ~ .plot .case-h,
+    #gkz-h:checked ~ .plot .case-g { display: none; }
+    @media (max-width: 480px) {
+      #gkz-weights fieldset { padding: .75rem; }
+      #gkz-weights label { font-size: .85rem; padding: .6rem .45rem; }
+    }
+  </style>
+  <fieldset>
+    <legend>重み <i>w</i> を選ぶ</legend>
+    <input id="gkz-g" type="radio" name="gkz-weight" checked>
+    <label for="gkz-g">G (0,1,0)</label>
+    <input id="gkz-h" type="radio" name="gkz-weight">
+    <label for="gkz-h">H (1,0,1)</label>
+    <div class="plot">
+      <svg viewBox="0 0 300 150" aria-hidden="true" text-anchor="middle">
+        <path d="M38 28H275 M38 112H275 M50 18V122 M156 18V122 M262 18V122" fill="none" stroke="var(--color-border)"/>
+        <text x="19" y="13" font-style="italic">w</text>
+        <text x="19" y="33">1</text><text x="19" y="117">0</text>
+        <text x="50" y="142">0</text><text x="156" y="142">1</text><text x="262" y="142">2</text>
+        <text x="287" y="142" font-style="italic">j</text>
+        <g class="case-g">
+          <path d="M50 112L156 28L262 112" fill="none" stroke="var(--color-text-muted)" stroke-dasharray="5 4"/>
+          <path d="M50 112H262" stroke="var(--color-accent)" stroke-width="4"/>
+          <circle cx="50" cy="112" r="5"/><circle cx="156" cy="28" r="5"/><circle cx="262" cy="112" r="5"/>
+        </g>
+        <g class="case-h">
+          <path d="M50 28H262" stroke="var(--color-text-muted)" stroke-dasharray="5 4"/>
+          <path d="M50 28L156 112L262 28" fill="none" stroke="var(--color-accent)" stroke-width="4"/>
+          <circle cx="50" cy="28" r="5"/><circle cx="156" cy="112" r="5"/><circle cx="262" cy="28" r="5"/>
+        </g>
+      </svg>
+      <div class="result" aria-live="polite" aria-atomic="true">
+        <div class="case-g">
+          <span>下側の辺は [0, 2] の 1 本</span>
+          <b>$P_w(t)=2$</b>
+          <span>対数を含まない解が 2 本</span>
+        </div>
+        <div class="case-h">
+          <span>下側の辺は [0, 1], [1, 2] の 2 本</span>
+          <b>$P_w(t)=1+t$</b>
+          <span>対数を含まない解が 1 本</span>
+          <span>対数次数が 1 の解が 1 本</span>
+        </div>
+      </div>
+    </div>
+  </fieldset>
+</div>
