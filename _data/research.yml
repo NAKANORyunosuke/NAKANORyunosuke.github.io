@@ -134,6 +134,12 @@ sections:
           en: "Talks"
       items:
           - date:
+                ja: "2027年2月15日"
+                en: "15 February 2027"
+            description:
+                ja: '中野竜之介, "3本の直線が語る楕円曲線", <a href="https://www.otaru-uc.ac.jp/~goto/etc/conf/matsumoto65.html">オホーツク特殊関数セミナー2027</a>, 北見工業大学, 2027年2月15日'
+                en: '中野竜之介, "3本の直線が語る楕円曲線", <a href="https://www.otaru-uc.ac.jp/~goto/etc/conf/matsumoto65.html">オホーツク特殊関数セミナー2027</a>, 北見工業大学, 2027年2月15日'
+          - date:
                 ja: "2027年1月8日"
                 en: "8 January 2027"
             description:
