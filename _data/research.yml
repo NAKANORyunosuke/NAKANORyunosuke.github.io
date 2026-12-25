@@ -134,6 +134,12 @@ sections:
           en: "Talks"
       items:
           - date:
+                ja: "2027年2月28日〜3月4日"
+                en: "28 February – 4 March 2027"
+            description:
+                ja: '中野竜之介, "楕円曲線の巡回3重被覆とHermiteモジュラー4次元多様体", <a href="https://www.math.sci.hokudai.ac.jp/~wakate/mcyr/2027/ja/index.html">第23回数学総合若手研究集会〜数学の交叉点〜</a>, 北海道大学, 2027年2月28日〜3月4日（講演日未定）'
+                en: '中野竜之介, "楕円曲線の巡回3重被覆とHermiteモジュラー4次元多様体", <a href="https://www.math.sci.hokudai.ac.jp/~wakate/mcyr/2027/ja/index.html">第23回数学総合若手研究集会〜数学の交叉点〜</a>, 北海道大学, 2027年2月28日〜3月4日（講演日未定）'
+          - date:
                 ja: "2027年2月15日"
                 en: "15 February 2027"
             description:
